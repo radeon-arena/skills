@@ -37,7 +37,7 @@ Add a separate redaction/gaps note for the user, outside the draft. Never descri
 
 ## Safety
 
-No new command execution, external submission, or claims of official support or publication approval. Public-source reconstruction does not authorize redistribution of internal text or attachments.
+No new command execution, external submission, or claims about support status or publication approval beyond the evidence. Public-source reconstruction does not authorize redistribution of internal text or attachments.
 
 ## Public References
 
