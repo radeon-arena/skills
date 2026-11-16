@@ -4,6 +4,14 @@ A series of independent, single-task skills for AMD GPU setup and first-line com
 
 There is deliberately no root `SKILL.md` and no all-purpose support skill. Each directory below is a standalone skill with its own trigger, inputs, procedure, boundaries, output, and public references. Skills do not automatically invoke one another.
 
+## Project Direction and Status
+
+As decided on 2026-11-16, Skills, MCP and A2A are built on **Radeon Arena**, not RadeonCloud. Complete and launch the Arena experience first, then integrate ChinaADP user management. Current Arena authentication remains in place until that later integration; this is not an anonymous-access policy.
+
+The twelve skills are published in this repository. On 2026-11-16, the server-side knowledge corpus was deployed to the existing Arena A2A service, using the **AMD official community support ROCm FAQ**, its introduction material, these skills and the companion MCP documentation. Authenticated knowledge queries were verified through the public A2A endpoint with source citations. The full FAQ is not bundled here, and ChinaADP integration remains a later phase.
+
+The package's community-authored status does not change the official status of the AMD FAQ used by the server-side knowledge base. Preserve each source's hardware, OS, release, question and page references. The skills remain independently usable without the knowledge service.
+
 ## Catalog
 
 | Skill | One task | Deliverable |
