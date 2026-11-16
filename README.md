@@ -1,6 +1,6 @@
 # AMD GPU Community Support Skills
 
-A series of independent, single-task skills for AMD GPU setup and first-line community support. This is community-authored guidance based on public documentation, not an official AMD support service or hardware certification.
+A series of independent, single-task skills for AMD GPU setup and first-line support, published on Radeon Arena by China ADP (AMD Developer Community). The guidance is based on public documentation; it is not a hardware certification.
 
 There is deliberately no root `SKILL.md` and no all-purpose support skill. Each directory below is a standalone skill with its own trigger, inputs, procedure, boundaries, output, and public references. Skills do not automatically invoke one another.
 
@@ -10,7 +10,7 @@ As decided on 2026-11-16, Skills, MCP and A2A are built on **Radeon Arena**, not
 
 The twelve skills are published in this repository. On 2026-11-16, the server-side knowledge corpus was deployed to the existing Arena A2A service, using the **AMD official community support ROCm FAQ**, its introduction material, these skills and the companion MCP documentation. Authenticated knowledge queries were verified through the public A2A endpoint with source citations. The full FAQ is not bundled here, and ChinaADP integration remains a later phase.
 
-The package's community-authored status does not change the official status of the AMD FAQ used by the server-side knowledge base. Preserve each source's hardware, OS, release, question and page references. The skills remain independently usable without the knowledge service.
+The server-side knowledge base uses the official AMD ROCm community support FAQ. Preserve each source's hardware, OS, release, question and page references. The skills remain independently usable without the knowledge service.
 
 ## Catalog
 
@@ -47,7 +47,7 @@ Each skill carries its own safety boundaries so it remains usable independently.
 
 Use the exact GPU, platform, and release's public requirements at execution time. `latest` documentation can change: record the resolved release-specific source and access date in results. Preview, not listed, unsupported, and unknown are distinct states. Missing tools or telemetry are not proof of hardware failure.
 
-Only public-source procedures belong in this package. Internal systems, private debugger extensions, unpublished implementation details, credentials, and customer examples are excluded. This does not claim legal publication clearance, an official endorsement, or a license grant for third-party material.
+Only public-source procedures belong in this package. Internal systems, private debugger extensions, unpublished implementation details, credentials, and customer examples are excluded. Referenced third-party material keeps its own license.
 
 ## Validation Scope
 

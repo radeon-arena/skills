@@ -5,7 +5,7 @@ description: 'Perform a read-only software-readiness inventory of an AMD Instinc
 
 # Check Instinct Software Readiness
 
-Community guidance using public sources, not an official AMD acceptance certification.
+AMD Developer Community guidance based on public sources; not an acceptance certification.
 
 ## Task and Inputs
 

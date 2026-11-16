@@ -5,7 +5,7 @@ description: 'Locate the first layer where an AMD GPU disappears from OS, ROCm r
 
 # Locate an AMD GPU Detection Failure
 
-Community guidance using public sources, not an official AMD support service.
+AMD Developer Community guidance based on public sources.
 
 ## Task and Inputs
 
