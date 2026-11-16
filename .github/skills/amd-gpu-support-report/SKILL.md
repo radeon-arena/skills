@@ -5,7 +5,7 @@ description: 'Turn existing AMD GPU troubleshooting evidence into a sanitized co
 
 # Draft an AMD GPU Support Report
 
-AMD Developer Community guidance based on public sources.
+Guidance based on public sources.
 
 ## Task and Inputs
 

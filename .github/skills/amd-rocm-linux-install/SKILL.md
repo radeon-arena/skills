@@ -5,7 +5,7 @@ description: 'Install a documented ROCm runtime configuration on native Linux fo
 
 # Install ROCm on Native Linux
 
-AMD Developer Community guidance based on public sources.
+Guidance based on public sources.
 
 ## Task and Preconditions
 

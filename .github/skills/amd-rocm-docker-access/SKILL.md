@@ -5,7 +5,7 @@ description: 'Diagnose AMD GPU device access in an existing ROCm Docker containe
 
 # Diagnose ROCm Docker GPU Access
 
-AMD Developer Community guidance based on public sources.
+Guidance based on public sources.
 
 ## Task and Preconditions
 

@@ -5,7 +5,7 @@ description: 'Set up a release-documented AMD ROCm environment inside WSL2. Use 
 
 # Set Up ROCm in WSL2
 
-AMD Developer Community guidance based on public sources.
+Guidance based on public sources.
 
 ## Task and Preconditions
 

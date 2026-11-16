@@ -5,7 +5,7 @@ description: 'Assess whether an exact AMD GPU, OS, driver, ROCm, Python, and fra
 
 # Check ROCm Compatibility
 
-AMD Developer Community guidance based on public sources.
+Guidance based on public sources.
 
 ## Task and Inputs
 

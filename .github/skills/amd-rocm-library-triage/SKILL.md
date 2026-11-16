@@ -5,7 +5,7 @@ description: 'Diagnose ROCm or PyTorch import failures involving missing shared 
 
 # Diagnose a ROCm Library Load Failure
 
-AMD Developer Community guidance based on public sources.
+Guidance based on public sources.
 
 ## Task and Inputs
 

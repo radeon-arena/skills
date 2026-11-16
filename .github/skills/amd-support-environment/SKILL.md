@@ -5,7 +5,7 @@ description: 'Collect a minimal, sanitized AMD GPU support environment inventory
 
 # Collect an AMD GPU Support Environment
 
-AMD Developer Community guidance based on public sources.
+Guidance based on public sources.
 
 ## Task and Inputs
 

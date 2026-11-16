@@ -5,7 +5,7 @@ description: 'Verify an existing PyTorch ROCm installation with one tiny GPU ten
 
 # Verify PyTorch ROCm GPU Execution
 
-AMD Developer Community guidance based on public sources.
+Guidance based on public sources.
 
 ## Task and Preconditions
 

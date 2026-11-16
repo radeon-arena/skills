@@ -5,7 +5,7 @@ description: 'Collect and classify evidence for AMD Radeon or Ryzen graphics dri
 
 # Triage a Windows AMD Display Problem
 
-AMD Developer Community guidance based on public sources.
+Guidance based on public sources.
 
 ## Task and Inputs
 

@@ -5,7 +5,7 @@ description: 'Install an officially documented prebuilt PyTorch ROCm package int
 
 # Install Prebuilt PyTorch for ROCm
 
-AMD Developer Community guidance based on public sources.
+Guidance based on public sources.
 
 ## Task and Preconditions
 

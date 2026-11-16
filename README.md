@@ -1,6 +1,6 @@
 # AMD GPU Community Support Skills
 
-A series of independent, single-task skills for AMD GPU setup and first-line support, published on Radeon Arena by China ADP (AMD Developer Community). The guidance is based on public documentation; it is not a hardware certification.
+A series of independent, single-task skills for AMD GPU setup and first-line support, published on Radeon Arena. The guidance is based on public documentation; it is not a hardware certification.
 
 There is deliberately no root `SKILL.md` and no all-purpose support skill. Each directory below is a standalone skill with its own trigger, inputs, procedure, boundaries, output, and public references. Skills do not automatically invoke one another.
 
