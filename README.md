@@ -52,3 +52,6 @@ Only public-source procedures belong in this package. Internal systems, private 
 ## Validation Scope
 
 Static checks cover frontmatter, skill-directory naming, catalog links, required task sections, and syntax of embedded Python examples. No hardware run, driver/package installation, GPU workload, container reconfiguration, or end-to-end client discovery test has been performed. Public references are instructions to verify against current release documentation, not a pinned compatibility guarantee.
+## License
+
+MIT. See [LICENSE](LICENSE). Referenced third-party material keeps its own license.
